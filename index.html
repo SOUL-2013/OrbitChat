@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161b30">
+  <title>OrbitChat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="mark">◉</span><div><strong>OrbitChat</strong><small>Community workspace</small></div></div>
+      <div class="section-label">CHANNELS</div>
+      <nav id="channels" aria-label="Chat channels"></nav>
+      <div class="sidebar-bottom">
+        <button class="profile" id="profileButton"><span class="avatar" id="myAvatar">Y</span><span><strong id="myName">Your name</strong><small>Edit profile</small></span><span class="edit">✎</span></button>
+      </div>
+    </aside>
+    <main class="chat">
+      <header class="chat-header"><button id="menuButton" class="menu" aria-label="Toggle channels">☰</button><div class="channel-icon">#</div><div class="heading"><h1 id="channelName">general</h1><p id="channelDescription">Everyday conversations</p></div><span class="status" id="status">Local preview</span></header>
+      <div class="messages" id="messages" role="log" aria-live="polite"></div>
+      <form class="composer" id="composer"><div class="input-wrap"><textarea id="message" rows="1" maxlength="2000" placeholder="Write a message…" aria-label="Message" required></textarea><button type="submit" class="send">Send <span>➤</span></button></div><p class="hint">Enter to send · Shift + Enter for a new line</p></form>
+    </main>
+  </div>
+  <dialog id="profileDialog"><form id="profileForm"><h2>Your profile</h2><p>Choose the name shown beside your messages.</p><label for="nameInput">Display name</label><input id="nameInput" maxlength="32" required autocomplete="nickname"><div class="actions"><button type="button" id="cancelProfile">Cancel</button><button class="send" type="submit">Save name</button></div></form></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
